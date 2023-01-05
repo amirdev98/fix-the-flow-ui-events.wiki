@@ -1,0 +1,1 @@
+IK heb en tijdens het bouwen en aan het einde van de opdracht bij elke knop getest als het werkt
