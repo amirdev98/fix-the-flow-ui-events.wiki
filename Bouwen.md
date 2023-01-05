@@ -3,7 +3,7 @@ Bij het bouwen van de knoppen ging ik goed naar de bronnen kijken en heb ik mij 
 Hier is een code voorbeeld in Javascript van de knop trill waar ik dblclick gebruik.
 Onder de JS code staat ook hoe ik de @keyframes heb gebruikt.
 
-```
+```Javascript
 let trill = document.querySelector("a:nth-of-type(1)");
 
 trill.addEventListener("dblclick", trillHandler);
@@ -46,5 +46,5 @@ background-color:cadetblue
 
 }
  }
- CSS```
-Een ander voorbeeld van de knop
+ ```
+
